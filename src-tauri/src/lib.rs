@@ -12,6 +12,7 @@ pub fn run() {
                 .title("tauri-noredirectionbitmap-repro")
                 .inner_size(800.0, 600.0)
                 .transparent(true)
+                // .no_redirection_bitmap(true)
                 .effects(EffectsBuilder::new().effect(Effect::Mica).build())
                 .build()?;
 
